@@ -13,6 +13,6 @@ gem "yard", "~> 0.9"
 
 group :browser do
   # Renders the generated HTML in headless Chrome (spec/browser). Needs a local Chrome.
-  gem "ferrum", "~> 0.17"
+  gem "ferrum", "~> 1.0"
   gem "webrick", "~> 1.9"
 end
